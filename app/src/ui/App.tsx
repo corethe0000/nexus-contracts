@@ -66,8 +66,8 @@ export function App() {
 
   const onWaiting = useCallback((n: number) => {
     setWaiting(n);
-    publishOverview(n, t('contract payments are ready for you to claim'));
-  }, []);
+    publishOverview(n, t('contract payments are ready for you to claim'), genesis);
+  }, [genesis]);
 
   if (!session) {
     if (!wallet) {
